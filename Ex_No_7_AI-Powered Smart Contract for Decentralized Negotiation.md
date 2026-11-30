@@ -1,4 +1,7 @@
 # Experiment 7: AI-Powered Smart Contract for Decentralized Negotiation
+# NAME : YAZHINI R R
+# REG NO : 212224100063
+# DATE : 30.11.2026
 # Aim:
 # To create a smart contract that integrates AI logic for automated negotiation in decentralized commerce. The contract adjusts price and conditions dynamically based on real-time market trends using an on-chain AI model.
 
@@ -95,12 +98,16 @@ contract AIPoweredNegotiation {
 
 # Expected Output:
 Buyers submit offers, and the contract auto-negotiates the price.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ad5cb8e3-66d6-4e24-856a-90cadd5e85de" />
+
 
 
 If the buyer’s offer is fair, the deal is executed.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/fcf9355c-2c93-4b9e-ac47-a2f89a046a6b" />
 
 
 If the offer is too low, the contract suggests a counteroffer.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/70361c65-ad75-4ce4-b3f3-f3883f4dc27f" />
 
 
 
@@ -117,5 +124,5 @@ Can be extended to AI oracles for real-time market data.
 Inspired by AI-enhanced commerce and eBay-like decentralized auctions.
 
 # RESULT:
-
+Thus the experiment to create a smart contract that integrates AI logic for automated negotiation in decentralized commerce has been successfully completed and the output is verified.
 
